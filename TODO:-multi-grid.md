@@ -37,3 +37,15 @@
 
 			
 ```
+
+![image](https://user-images.githubusercontent.com/21064622/209439546-a0c6ac5c-43e8-4544-b3a0-57d75b2b0719.png)
+```
+
+
+
+    display: flex;
+    /* grid-auto-columns: max-content; */
+    /* grid-auto-flow: column; */
+    flex-wrap: wrap;
+    justify-content: center;
+```
