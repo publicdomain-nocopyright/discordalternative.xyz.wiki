@@ -3,8 +3,7 @@
 
 
 
-```
-    grid-template-columns: auto auto auto;
+```    grid-template-columns: auto auto auto;
 	
 	repeat(auto-fit, minmax(max-content, 1fr))
 	
@@ -25,4 +24,14 @@
 	
 	
 	    grid-template-columns: fit-content(400px);
+		
+		
+		
+		
+		
+		
+		grid-auto-flow: column;
+		grid-template-columns: repeat(2, 1fr);
+
+			
 ```
