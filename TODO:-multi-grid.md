@@ -33,5 +33,7 @@
 		grid-auto-flow: column;
 		grid-template-columns: repeat(2, 1fr);
 
+    grid-auto-columns: max-content;
+
 			
 ```
